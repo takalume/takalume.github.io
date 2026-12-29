@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takalume — Windows向けAI RAW現像ソフト</title>
+<meta name="description" content="TakalumeはWindows向けAI RAW現像ソフトです。AIが写真を理解し、自然な美しさを引き出す。AIは分析と判断のみで、画像を生成・描き直ししません。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Takalume — Windows向けAI RAW現像ソフト">
+<meta property="og:description" content="Intelligent analysis. Natural results. Complete control. AIが写真を理解し、自然な美しさを引き出す。">
+<meta property="og:image" content="ogp.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <img src="icon.png" alt="Takalume">
+  <span class="name">Takalume</span>
+  <nav>
+    <a href="index.html">トップ</a>
+    <a href="help.html">ヘルプ</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero">
+  <img src="icon.png" alt="Takalume アイコン">
+  <h1>Takalume</h1>
+  <p class="tag">Intelligent analysis. Natural results. Complete control.</p>
+  <p class="concept">AIが写真を理解し、自然な美しさを引き出す。<br>
+  Windows向けAI RAW現像ソフトです。</p>
+  <p class="dev">Developed by TAKA</p>
+  <div class="cta">
+    <!-- ダウンロードリンク未定: 公開先が決まったらここにURLを入れる -->
+    <span class="btn disabled">ダウンロード（準備中）</span>
+    <a class="btn sub" href="help.html">使い方を見る</a>
+  </div>
+</section>
+
+<h2>Takalumeについて</h2>
+<p>Takalumeは、RAW写真をAIが分析して現像パラメーターとマスクを判断する
+自動現像ソフトです。AIは画像を生成・描き直しせず、分析と判断だけを行います。
+実際の現像はRAW現像エンジンが行い、元のRAWファイルは変更されません。
+写真が外部へ送信されることもありません。</p>
+
+<div class="cards">
+  <div class="card">
+    <h3>AI自動現像 6案</h3>
+    <p>ナチュラル／鮮やか／明るめ／コントラスト重視／ディテール重視／
+    AIおすすめの6案を点数順に表示。一番おすすめが最上位に出て、
+    点差を見ながら比較できます。</p>
+  </div>
+  <div class="card">
+    <h3>細かい手動調整</h3>
+    <p>露出・色温度・トーン・HSL・カーブ・カラーグレーディング・
+    局所マスク・レンズ補正まで。AIの案を土台に、自分の味に仕上げられます。</p>
+  </div>
+  <div class="card">
+    <h3>提案チップ</h3>
+    <p>WBの強かぶり、逆光、霧、雪の灰色化など、AI判定が外れやすい所は
+    提案として表示し、押したときだけ効きます。勝手に強い補正はしません。</p>
+  </div>
+  <div class="card">
+    <h3>カタログと書き出し</h3>
+    <p>評価・キーワード・コレクションで写真を整理し、
+    JPEG／TIFF／PNG／WebP／AVIFへ書き出し。色空間や寸法も選べます。</p>
+  </div>
+</div>
+
+<h2>対応フォーマット</h2>
+<p>NEF／CR2／CR3／ARW／DNG／RAF／ORF／RW2などのRAW形式と、
+JPEG／TIFF／PNGに対応しています。</p>
+
+<h2>AIモデル</h2>
+<table>
+<tr><th>モデル</th><th>役割</th></tr>
+<tr><td>ConvNeXt-Large</td><td>被写体・シーン認識</td></tr>
+<tr><td>CLIP ViT-L/14</td><td>シーン判定の補強</td></tr>
+<tr><td>U2Net-lite</td><td>被写体マスク</td></tr>
+<tr><td>MobileSAM</td><td>空マスクの境界</td></tr>
+<tr><td>PP-HumanSeg + MODNet</td><td>人物マスク</td></tr>
+<tr><td>YuNet</td><td>顔の位置検出（顔認識はしません）</td></tr>
+<tr><td>DnCNN</td><td>AIノイズ低減</td></tr>
+</table>
+<p class="note">大きいモデル2つ（合計約500MB）は初回起動時に自動ダウンロード
+されます。失敗してもアプリは起動し、次回に再試行します。</p>
+
+<h2>動作環境</h2>
+<table>
+<tr><th>項目</th><th>内容</th></tr>
+<tr><td>OS</td><td>Windows 11（64bit）</td></tr>
+<tr><td>形式</td><td>単体EXE（インストーラー不要）</td></tr>
+<tr><td>初回起動</td><td>大モデル約500MBの自動ダウンロード（ネット接続が必要）</td></tr>
+</table>
+<p>EXEは未署名のため、起動時にWindows SmartScreenの警告が出ることがあります。</p>
+
+<h2>使い方</h2>
+<p>画面の構成、基本の流れ、ショートカット、困ったときは
+<a href="help.html">ヘルプページ</a>にまとめています。</p>
+</main>
+
+<footer>
+Takalume / Developed by TAKA<br>
+Intelligent analysis. Natural results. Complete control.
+</footer>
+</body>
+</html>

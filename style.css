@@ -1,0 +1,49 @@
+:root{
+  --bg:#191919; --panel:#212121; --panel2:#262626; --line:#383838;
+  --text:#e6e6e6; --sub:#a8a8a8; --accent:#7fa3c0; --btn:#3d5a73;
+}
+*{box-sizing:border-box}
+body{font-family:"Yu Gothic UI","Yu Gothic","Hiragino Kaku Gothic ProN","Segoe UI",sans-serif;
+  background:var(--bg);color:var(--text);margin:0;line-height:1.75;font-size:15px}
+header.site{background:var(--panel);border-bottom:1px solid var(--line)}
+header.site .inner{max-width:920px;margin:0 auto;padding:14px 24px;
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header.site img{width:40px;height:40px;border-radius:9px}
+header.site .name{font-size:20px;font-weight:600;letter-spacing:.02em}
+header.site nav{margin-left:auto;display:flex;gap:18px}
+header.site nav a{color:var(--sub);text-decoration:none;font-size:14px}
+header.site nav a:hover{color:var(--text)}
+main{max-width:920px;margin:0 auto;padding:24px}
+.hero{text-align:center;padding:44px 16px 30px}
+.hero img{width:120px;height:120px;border-radius:26px}
+.hero h1{font-size:40px;margin:18px 0 4px;font-weight:600;letter-spacing:.02em}
+.hero .tag{color:var(--sub);margin:4px 0}
+.hero .concept{font-size:17px;margin:16px auto 0;max-width:640px}
+.hero .dev{color:var(--sub);font-size:13px;margin-top:10px}
+.cta{margin:26px 0 6px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--btn);color:#fff;text-decoration:none;
+  padding:10px 26px;border-radius:6px;font-size:15px}
+.btn.sub{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+.btn.disabled{background:var(--panel2);color:var(--sub);border:1px solid var(--line);cursor:default}
+h2{font-size:20px;border-left:3px solid var(--accent);padding-left:10px;margin:38px 0 10px}
+h3{font-size:16px;margin:22px 0 6px}
+p,li{color:#d8d8d8}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.card h3{margin-top:0}
+.card p{margin:6px 0 0;color:var(--sub);font-size:14px}
+table{border-collapse:collapse;width:100%;margin:10px 0}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;font-size:14px}
+th{background:var(--panel2)}
+kbd{background:#2e2e2e;border:1px solid #4a4a4a;border-bottom-width:2px;
+  border-radius:4px;padding:1px 7px;font-family:Consolas,monospace;font-size:13px}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px 16px}
+footer{color:#8a8a8a;border-top:1px solid var(--line);padding:22px 24px;
+  text-align:center;font-size:13px;margin-top:44px}
+a{color:#8aa5bd}
+@media (max-width:640px){
+  .hero h1{font-size:32px}
+  main{padding:16px}
+  header.site nav{margin-left:0}
+  th,td{font-size:13px;padding:6px 8px}
+}

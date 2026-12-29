@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takalume ヘルプ — 使い方</title>
+<meta name="description" content="Takalumeの使い方、画面の構成、ショートカット、困ったときの対処。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Takalume ヘルプ — 使い方">
+<meta property="og:description" content="Intelligent analysis. Natural results. Complete control.">
+<meta property="og:image" content="ogp.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <img src="icon.png" alt="Takalume">
+  <span class="name">Takalume ヘルプ</span>
+  <nav>
+    <a href="index.html">トップ</a>
+    <a href="help.html">ヘルプ</a>
+  </nav>
+</div></header>
+
+<main>
+<p class="note">Intelligent analysis. Natural results. Complete control.<br>
+AIが写真を理解し、自然な美しさを引き出す。Developed by TAKA</p>
+
+<h2>Takalumeについて</h2>
+<p>TakalumeはWindows向けAI RAW現像ソフトです。AIは写真を生成・
+描き直しせず、写真を分析して現像パラメーターとマスクを判断します。
+実際の現像はRAW現像エンジンが行い、元のRAWファイルは変更されません。
+写真が外部へ送信されることはありません。</p>
+
+<h2>画面の構成</h2>
+<table>
+<tr><th>モジュール</th><th>役割</th></tr>
+<tr><td>ライブラリ</td><td>写真の選別・評価・キーワード・コレクション。
+右の調整パネルを隠して一覧と写真を広く使えます。</td></tr>
+<tr><td>現像</td><td>AI自動現像と手動調整。右パネルはヒストグラム→
+★一番おすすめ→基本補正の順です。</td></tr>
+<tr><td>書き出し</td><td>書き出し設定へ移動します。形式・寸法・
+色空間・品質を選んで書き出します。</td></tr>
+<tr><td>印刷</td><td>印刷プレビューと印刷用書き出しへの導線です
+（用紙・dpiは書き出し設定で指定します）。</td></tr>
+</table>
+<p>画面下のフィルムストリップで、開いている写真をクリックして
+切り替えられます。モジュールを切り替えても編集中の内容は失われません。</p>
+
+<h2>基本の使い方</h2>
+<ol>
+<li>「写真を開く」またはドラッグ＆ドロップでRAW/JPEGを開きます。</li>
+<li>「AI自動現像」を押すと、分析して現像案を6つ出します。
+点数が一番高い案が「★一番おすすめ」として一番上に出ます。</li>
+<li>案を採用するか、右パネルのスライダーで手動調整します。
+提案チップ（WB・逆光・霧など）は押したときだけ効きます。</li>
+<li>「書き出し」でJPEG/TIFF/PNG/WebP/AVIF等に保存します。
+元のRAWは上書きされません。</li>
+</ol>
+
+<h2>AIモデルについて</h2>
+<table>
+<tr><th>モデル</th><th>役割</th></tr>
+<tr><td>ConvNeXt-Large</td><td>被写体・シーン認識</td></tr>
+<tr><td>CLIP ViT-L/14</td><td>シーン判定の補強</td></tr>
+<tr><td>U2Net-lite</td><td>被写体マスク</td></tr>
+<tr><td>MobileSAM</td><td>空マスクの境界</td></tr>
+<tr><td>PP-HumanSeg + MODNet</td><td>人物マスク</td></tr>
+<tr><td>YuNet</td><td>顔の位置検出（顔認識はしません）</td></tr>
+<tr><td>DnCNN</td><td>AIノイズ低減</td></tr>
+</table>
+<p class="note">大きいモデル2つ（合計約500MB）は初回起動時に
+自動ダウンロードされます。失敗してもアプリは起動し、次回に再試行します。</p>
+
+<h2>主なショートカット</h2>
+<table>
+<tr><th>キー</th><th>動作</th></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>O</kbd></td><td>写真を開く</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>E</kbd></td><td>書き出し</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>K</kbd></td><td>機能を検索</td></tr>
+<tr><td><kbd>1</kbd>〜<kbd>6</kbd></td><td>現像案を採用（表示順）</td></tr>
+<tr><td><kbd>B</kbd></td><td>編集前/後 切替</td></tr>
+<tr><td><kbd>J</kbd></td><td>白飛び/黒つぶれ警告</td></tr>
+<tr><td><kbd>P</kbd> / <kbd>X</kbd> / <kbd>U</kbd></td>
+<td>Pick / Reject / 未判定</td></tr>
+<tr><td><kbd>←</kbd> / <kbd>→</kbd></td><td>前/次の写真</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td>元に戻す</td></tr>
+<tr><td><kbd>R</kbd></td><td>AIおすすめに戻す</td></tr>
+</table>
+<p>全ショートカットはアプリの「ヘルプ→キーボードショートカット一覧」
+で確認できます。</p>
+
+<h2>困ったとき</h2>
+<h3>書き出しが遅い</h3>
+<p>AI現像や編集の確定後に、裏でフル解像度の現像済みフレームを
+事前計算しています。少し待ってから書き出すと速くなります。
+画質を落として速くすることはしていません。</p>
+<h3>起動時に警告が出る</h3>
+<p>EXEは未署名のため、Windows SmartScreenの警告が出ることがあります。</p>
+<h3>色がおかしい・判定が外れる</h3>
+<p>左パネルの「判定の根拠」でモデル間の一致/割れを確認できます。
+被写体の上書き、提案チップ、手動調整で直せます。
+スコアは正解率ではありません。</p>
+<h3>初回起動でモデルが落ちてこない</h3>
+<p>ネット接続を確認して、アプリを再起動してください。
+ダウンロードは途中から再開でき、失敗しても次回に再試行します。</p>
+</main>
+
+<footer>
+Takalume / Developed by TAKA<br>
+Intelligent analysis. Natural results. Complete control.
+</footer>
+</body>
+</html>
