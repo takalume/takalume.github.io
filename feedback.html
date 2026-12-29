@@ -10,13 +10,13 @@
 <meta property="og:description" content="Intelligent analysis. Natural results. Complete control.">
 <meta property="og:image" content="ogp.png">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="favicon.ico?v=20261229-8">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=20261229-8">
-<link rel="stylesheet" href="style.css?v=20261229-8">
+<link rel="icon" href="favicon.ico?v=20261229-9">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=20261229-9">
+<link rel="stylesheet" href="style.css?v=20261229-9">
 </head>
 <body>
 <header class="site"><div class="inner">
-  <a class="brand" href="index.html"><img src="icon.png?v=20261229-8" alt="Takalume"><span class="name">Takalume</span></a>
+  <a class="brand" href="index.html"><img src="icon.png?v=20261229-9" alt="Takalume"><span class="name">Takalume</span></a>
   <nav aria-label="サイト内ナビゲーション">
     <a href="index.html">トップ</a>
     <a href="features.html">機能</a>
@@ -28,7 +28,7 @@
 </div></header>
 <main>
 <h1 class="page-title">要望を送る</h1>
-<p>選んで、書くだけ。1分で送れます。</p>
+<p>選んで、書くだけ。アカウント不要で、1分で送れます。</p>
 
 <form id="fb-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
 <input type="hidden" name="access_key" value="f636c8d7-4bd0-485c-89c4-144796badf63">
@@ -76,9 +76,8 @@ placeholder="例）書き出しがもう少し速いとうれしいです。"></
 </fieldset>
 
 <div class="cta left fb-actions">
-<button type="submit" class="btn" id="fb-submit">アカウント不要で送信する</button>
+<button type="submit" class="btn" id="fb-submit">送信する</button>
 <button type="button" class="btn sub" id="fb-send">GitHubで送信する</button>
-<button type="button" class="btn sub" id="fb-copy">コピーして送る</button>
 </div>
 <p class="fb-status" id="fb-status" role="status" aria-live="polite"></p>
 <p class="fb-hint" id="fb-fallback" hidden>新しいタブが開かなかった場合は、
@@ -92,7 +91,7 @@ placeholder="例）書き出しがもう少し速いとうれしいです。"></
 
 <p class="note"><b>個人情報（氏名・住所・メールアドレスなど）は書かないでください。</b>
 写真を貼る場合は、GPS位置情報や顔が写っていないか確認してください。<br>
-「アカウント不要で送信する」を押すと、そのまま送信できます（アカウント登録は不要です）。
+「送信する」を押すと、そのまま送信できます。
 送信内容は開発者へメールで届きます。返信が必要な内容には対応できない場合があります。
 GitHubアカウントがある方は「GitHubで送信する」からIssuesとして投稿することもできます。</p>
 <p>詳しい報告テンプレートは<a href="contact.html">問い合わせ</a>、
@@ -175,42 +174,6 @@ Intelligent analysis. Natural results. Complete control.
       fallbackEl.hidden = false;
     }
   });
-  function copyFallback(text){
-    var ta = document.createElement("textarea");
-    ta.value = text;
-    ta.setAttribute("readonly", "");
-    ta.style.position = "fixed";
-    ta.style.opacity = "0";
-    document.body.appendChild(ta);
-    ta.select();
-    var ok = false;
-    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
-    document.body.removeChild(ta);
-    return ok;
-  }
-  document.getElementById("fb-copy").addEventListener("click", function(){
-    if (!requireText()) return;
-    var data = build();
-    var text = data.title + "\n\n" + data.body;
-    function done(){
-      statusEl.textContent = "コピーしました。GitHub Issuesの新規作成画面などに貼り付けて送ってください。";
-    }
-    function failed(){
-      if (copyFallback(text)){ done(); return; }
-      document.getElementById("fb-preview-box").open = true;
-      var range = document.createRange();
-      range.selectNodeContents(previewEl);
-      var sel = window.getSelection();
-      sel.removeAllRanges();
-      sel.addRange(range);
-      statusEl.textContent = "自動コピーできませんでした。下のプレビューを選択したので、手動でコピーしてください。";
-    }
-    if (navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(text).then(done, failed);
-    } else {
-      failed();
-    }
-  });
   document.getElementById("fb-form").addEventListener("submit", function(ev){
     ev.preventDefault();
     if (!requireText()) return;
@@ -231,14 +194,14 @@ Intelligent analysis. Natural results. Complete control.
           bodyEl.value = "";
           refresh();
         } else {
-          statusEl.textContent = "送信できませんでした。時間をおいて試すか、「GitHubで送信する」か「コピーして送る」を使ってください。";
+          statusEl.textContent = "送信できませんでした。時間をおいて試すか、「GitHubで送信する」を使ってください。";
         }
       });
     }).catch(function(){
-      statusEl.textContent = "送信できませんでした。通信環境を確認するか、「GitHubで送信する」か「コピーして送る」を使ってください。";
+      statusEl.textContent = "送信できませんでした。通信環境を確認するか、「GitHubで送信する」を使ってください。";
     }).finally(function(){
       btn.disabled = false;
-      btn.textContent = "アカウント不要で送信する";
+      btn.textContent = "送信する";
     });
   });
   refresh();
