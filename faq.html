@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takalume FAQ</title>
+<meta name="description" content="Takalumeのよくある質問とトラブルシューティング。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Takalume FAQ">
+<meta property="og:description" content="Intelligent analysis. Natural results. Complete control.">
+<meta property="og:image" content="ogp.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="index.html"><img src="icon.png" alt="Takalume"><span class="name">Takalume</span></a>
+  <nav aria-label="サイト内ナビゲーション">
+    <a href="index.html">トップ</a>
+    <a href="download.html">ダウンロード</a>
+    <a href="changelog.html">更新履歴</a>
+    <a href="help.html">ヘルプ</a>
+    <a href="faq.html" aria-current="page">FAQ</a>
+    <a href="gallery.html">ギャラリー</a>
+    <a href="features.html">機能</a>
+    <a href="ai-technology.html">AI技術</a>
+    <a href="roadmap.html">ロードマップ</a>
+    <a href="privacy.html">プライバシー</a>
+    <a href="contact.html">問い合わせ</a>
+    <a href="search.html">検索</a>
+  </nav>
+</div></header>
+<main>
+
+<h1 class="page-title">FAQ</h1>
+
+<h2>起動・インストール</h2>
+<details><summary>インストールは必要ですか？</summary>
+<p>不要です。ダウンロードした <code>Takalume.exe</code> をそのまま起動してください。</p></details>
+<details><summary>起動時にWindowsの警告が出ます</summary>
+<p>EXEが未署名のため、SmartScreenの警告が出ることがあります。
+ダウンロード元がこの公式サイト（GitHub Releases）であることと、
+<a href="download.html">ダウンロードページ</a>のSHA-256が一致することを確認してください。</p></details>
+<details><summary>対応OSは？</summary>
+<p>Windows 11（64bit）で実機確認済みです。その他のWindowsバージョンは未検証です。</p></details>
+
+<h2>AIモデル</h2>
+<details><summary>初回起動で何がダウンロードされますか？</summary>
+<p>大きいAIモデル2つ（ConvNeXt-LargeとCLIP ViT-L/14、合計約500MB）です。
+HTTPSで取得し、サイズとSHA-256を検証してから使います。
+保存先はユーザーフォルダ内のアプリデータ領域です。</p></details>
+<details><summary>ダウンロードに失敗しました</summary>
+<p>ネット接続を確認してアプリを再起動してください。ダウンロードは途中から再開でき、
+失敗しても次回起動時に再試行します。ダウンロード中はアプリを閉じないでください。</p></details>
+<details><summary>モデルをダウンロードしなくても動きますか？</summary>
+<p>動きます。被写体マスク・空・人物・顔検出・ノイズ低減の小さいモデルはEXEに入っているため、
+手動現像やマスク調整はそのまま使えます。大きいモデルがないと、
+シーン・被写体の認識精度が下がります。</p></details>
+<details><summary>モデルを再取得したい</summary>
+<p>アプリを終了し、ユーザーフォルダ内のアプリデータ領域にあるモデルフォルダを削除してから
+再起動すると、初回と同じようにダウンロードし直します。</p></details>
+
+<h2>RAW・現像</h2>
+<details><summary>対応しているRAW形式は？</summary>
+<p>NEF／CR2／CR3／ARW／DNG／RAF／ORF／RW2などのRAW形式と、JPEG／TIFF／PNGに対応しています。
+カメラごとの色再現プロファイルは機種により差があり、すべての機種で最適とは限りません。</p></details>
+<details><summary>AIのおすすめが期待と違います</summary>
+<p>6案の点差を見て別の案を選ぶ、被写体の判定を上書きする、提案チップを使う、
+右パネルで手動調整する、の順で直せます。左パネルの「判定の根拠」で
+モデル間の一致／割れも確認できます。スコアは正解率ではありません。</p></details>
+<details><summary>マスクの境界がきれいではありません</summary>
+<p>ブラシの追加／消去、境界まわりの調整、マスク量の調整で整えられます。
+髪のような細かい境界はまだ苦手な場合があります。</p></details>
+<details><summary>元のRAWファイルは変更されますか？</summary>
+<p>変更されません。現像結果は別ファイルとして書き出され、調整内容はパラメーターとして管理されます。</p></details>
+
+<h2>書き出し・性能</h2>
+<details><summary>書き出し形式と画質は？</summary>
+<p>JPEG／TIFF／PNG／WebP／AVIFに対応し、色空間（sRGB／Adobe RGB／ProPhoto／Display P3）、
+寸法、品質、dpiなどを選べます。速度のために画質を落とすことはしていません。</p></details>
+<details><summary>書き出しが遅いです</summary>
+<p>AI現像や編集の確定後に、裏でフル解像度の現像済みフレームを事前計算しています。
+少し待ってから書き出すと速くなります。フル解像度の現像はCPU中心のため、
+写真の画素数と調整内容により時間がかかります。</p></details>
+<details><summary>メモリを多く使いますか？</summary>
+<p>フル解像度のRAW現像とAIモデルでメモリを使います。重い場合は他のアプリを閉じ、
+書き出し寸法を小さくすると軽くなります。</p></details>
+
+<h2>プライバシー</h2>
+<details><summary>写真は外部へ送信されますか？</summary>
+<p>送信されません。現像とAI分析はすべてPCの中で行います。
+アプリの通信は、初回起動時のAIモデルダウンロード（Hugging FaceからHTTPSで取得）が中心です。
+提案チップの受諾／拒否などの記録も端末内のみに保存され、設定で切ることができます。</p></details>
+<details><summary>書き出した写真の位置情報は？</summary>
+<p>GPS・機材シリアル等のメタデータは既定で除去されます。必要な場合は書き出し設定で変更できます。</p></details>
+
+</main>
+<footer>
+Takalume / Developed by TAKA<br>
+Intelligent analysis. Natural results. Complete control.
+</footer>
+</body>
+</html>

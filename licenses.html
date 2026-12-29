@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takalume ライセンス</title>
+<meta name="description" content="Takalumeが使用するライブラリとAIモデルのライセンス一覧。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Takalume ライセンス">
+<meta property="og:description" content="Intelligent analysis. Natural results. Complete control.">
+<meta property="og:image" content="ogp.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="index.html"><img src="icon.png" alt="Takalume"><span class="name">Takalume</span></a>
+  <nav aria-label="サイト内ナビゲーション">
+    <a href="index.html">トップ</a>
+    <a href="download.html">ダウンロード</a>
+    <a href="changelog.html">更新履歴</a>
+    <a href="help.html">ヘルプ</a>
+    <a href="faq.html">FAQ</a>
+    <a href="gallery.html">ギャラリー</a>
+    <a href="features.html">機能</a>
+    <a href="ai-technology.html">AI技術</a>
+    <a href="roadmap.html">ロードマップ</a>
+    <a href="privacy.html">プライバシー</a>
+    <a href="contact.html">問い合わせ</a>
+    <a href="search.html">検索</a>
+  </nav>
+</div></header>
+<main>
+<h1 class="page-title">ライセンス</h1>
+<p>Takalumeが使用する主なライブラリとAIモデルの一覧です。
+ライセンス名は、同梱の通知ファイルやプロジェクト内の記録で
+確認できたものだけを書いています。確認できていないものは
+「不明（要確認）」と明記しています。</p>
+
+<h2>ライブラリ</h2>
+<div class="table-wrap"><table>
+<tr><th>名前</th><th>用途</th><th>ライセンス</th></tr>
+<tr><td>PySide6-Essentials</td><td>画面（GUI）</td><td>不明（要確認）</td></tr>
+<tr><td>rawpy（LibRaw）</td><td>RAWデコード</td><td>不明（要確認）</td></tr>
+<tr><td>NumPy</td><td>画像処理の数値計算</td><td>不明（要確認）</td></tr>
+<tr><td>Pillow</td><td>画像の読み書き</td><td>不明（要確認）</td></tr>
+<tr><td>tifffile</td><td>TIFFの読み書き</td><td>不明（要確認）</td></tr>
+<tr><td>ONNX Runtime</td><td>AIモデルの実行</td><td>不明（要確認）</td></tr>
+<tr><td>Lensfunデータベース</td><td>レンズ補正プロファイル</td><td>CC BY-SA 3.0</td></tr>
+</table></div>
+
+<h2>AIモデル・データ</h2>
+<div class="table-wrap"><table>
+<tr><th>名前</th><th>役割</th><th>ライセンス</th></tr>
+<tr><td>ConvNeXt-Large</td><td>被写体・シーン認識（初回ダウンロード）</td><td>不明（要確認）</td></tr>
+<tr><td>CLIP ViT-L/14</td><td>シーン判定の補強（初回ダウンロード）</td><td>不明（要確認）</td></tr>
+<tr><td>U2Net-lite</td><td>被写体マスク</td><td>不明（要確認）</td></tr>
+<tr><td>MobileSAM</td><td>空マスクの境界</td><td>重み: Apache License 2.0／ONNX変換: MIT</td></tr>
+<tr><td>PP-HumanSeg</td><td>人物マスク</td><td>Apache License 2.0</td></tr>
+<tr><td>MODNet</td><td>人物マスク</td><td>Apache License 2.0</td></tr>
+<tr><td>YuNet</td><td>顔の位置検出（顔認識はしません）</td><td>MIT License</td></tr>
+<tr><td>DnCNN</td><td>AIノイズ低減</td><td>MIT License</td></tr>
+<tr><td>空セグメンテーション（SegFormer系）</td><td>空マスク</td><td>不明（要確認）</td></tr>
+<tr><td>DCPプロファイル（同梱分）</td><td>カメラ色再現</td><td>パブリックドメインまたはCC0と明記されたもののみ同梱</td></tr>
+</table></div>
+<p class="note">「不明（要確認）」は、配布物の中にライセンス表記を確認できなかった
+という意味です。確認が取れ次第、このページを更新します。
+各ライセンスの全文は、それぞれの配布元の表記が正となります。</p>
+
+</main>
+<footer>
+Takalume / Developed by TAKA<br>
+Intelligent analysis. Natural results. Complete control.
+</footer>
+
+</body>
+</html>

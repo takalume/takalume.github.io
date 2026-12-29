@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takalume ロードマップ</title>
+<meta name="description" content="Takalumeの今後の開発方針。優先度P1〜P3。時期の約束ではありません。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Takalume ロードマップ">
+<meta property="og:description" content="Intelligent analysis. Natural results. Complete control.">
+<meta property="og:image" content="ogp.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="index.html"><img src="icon.png" alt="Takalume"><span class="name">Takalume</span></a>
+  <nav aria-label="サイト内ナビゲーション">
+    <a href="index.html">トップ</a>
+    <a href="download.html">ダウンロード</a>
+    <a href="changelog.html">更新履歴</a>
+    <a href="help.html">ヘルプ</a>
+    <a href="faq.html">FAQ</a>
+    <a href="gallery.html">ギャラリー</a>
+    <a href="features.html">機能</a>
+    <a href="ai-technology.html">AI技術</a>
+    <a href="roadmap.html" aria-current="page">ロードマップ</a>
+    <a href="privacy.html">プライバシー</a>
+    <a href="contact.html">問い合わせ</a>
+    <a href="search.html">検索</a>
+  </nav>
+</div></header>
+<main>
+<h1 class="page-title">ロードマップ</h1>
+<p class="note">これは開発の方向性を示すもので、時期や実装を約束するものではありません。
+内容は予告なく変更・中止される場合があります。
+画質を下げないこと、新機能は既定で無効／中立から始めることは、
+どの項目でも守ります。</p>
+
+<h2>P1: 画質と基盤</h2>
+<ul class="tight">
+<li><b>RAW段階のノイズ低減</b> — デモザイク前の段階でのNRを検討し、
+ディテールとノイズの両立を狙います。</li>
+<li><b>GPU現像</b> — 現在CPU中心の現像処理をGPUへ広げ、
+書き出し時間の短縮を狙います（画質は落としません）。</li>
+<li><b>カメラプロファイル</b> — 機種ごとの色再現プロファイルの拡充。</li>
+<li><b>撮影意図の推定</b> — 逆光や夕景など「あえての表現」を
+誤って補正しないための判定強化。</li>
+<li><b>マルチスケール処理</b> — 階調・明瞭度まわりの処理を
+複数のスケールで扱い、ハロー等を抑えます。</li>
+</ul>
+
+<h2>P2: 精度と使いやすさ</h2>
+<ul class="tight">
+<li><b>レンズ校正</b> — レンズ補正プロファイルの精度と対応範囲の改善。</li>
+<li><b>判断理由の表示</b> — AIがなぜそのパラメーターにしたかを、
+もっと分かりやすく示します。</li>
+<li><b>ソフトプルーフ拡充</b> — 印刷・色空間の見え方確認を広げます。</li>
+<li><b>セッション解析</b> — 撮影セッション単位で傾向を見て、
+一貫した仕上げを助けます。</li>
+</ul>
+
+<h2>P3: 応用</h2>
+<ul class="tight">
+<li><b>HDR・パノラマ強化</b> — 現在の合成処理の精度と
+使いやすさの向上。</li>
+<li><b>天体モード</b> — 星空・天体写真向けの判定と現像方針。</li>
+</ul>
+
+<p>要望や不具合の報告は<a href="contact.html">問い合わせページ</a>からどうぞ。
+優先順位の参考にしますが、すべての要望への対応を約束するものではありません。</p>
+
+</main>
+<footer>
+Takalume / Developed by TAKA<br>
+Intelligent analysis. Natural results. Complete control.
+</footer>
+
+</body>
+</html>

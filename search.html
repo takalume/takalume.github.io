@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takalume サイト内検索</title>
+<meta name="description" content="Takalume公式サイト内のページを検索します。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Takalume サイト内検索">
+<meta property="og:description" content="Intelligent analysis. Natural results. Complete control.">
+<meta property="og:image" content="ogp.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="index.html"><img src="icon.png" alt="Takalume"><span class="name">Takalume</span></a>
+  <nav aria-label="サイト内ナビゲーション">
+    <a href="index.html">トップ</a>
+    <a href="download.html">ダウンロード</a>
+    <a href="changelog.html">更新履歴</a>
+    <a href="help.html">ヘルプ</a>
+    <a href="faq.html">FAQ</a>
+    <a href="gallery.html">ギャラリー</a>
+    <a href="features.html">機能</a>
+    <a href="ai-technology.html">AI技術</a>
+    <a href="roadmap.html">ロードマップ</a>
+    <a href="privacy.html">プライバシー</a>
+    <a href="contact.html">問い合わせ</a>
+    <a href="search.html" aria-current="page">検索</a>
+  </nav>
+</div></header>
+<main>
+<h1 class="page-title">サイト内検索</h1>
+<p>このサイトのページ（トップ、ダウンロード、更新履歴、ヘルプ、FAQ、
+ギャラリー、機能、AI技術、ロードマップ、プライバシー、問い合わせ）を
+キーワードで検索できます。検索はブラウザの中で行われ、
+入力した言葉が外部へ送信されることはありません。</p>
+<form class="search-box" id="search-form" role="search">
+<label for="search-input">キーワード</label>
+<input type="search" id="search-input" name="q" autocomplete="off"
+ placeholder="例: 書き出し マスク">
+<button type="submit">検索</button>
+</form>
+<p id="search-status" class="note">キーワードを入力してください。空白で区切ると、すべての言葉を含むページを探します。</p>
+<div id="search-results"></div>
+<noscript><p class="note">検索にはJavaScriptが必要です。各ページは上部のナビゲーションから開けます。</p></noscript>
+
+</main>
+<footer>
+Takalume / Developed by TAKA<br>
+Intelligent analysis. Natural results. Complete control.
+</footer>
+<script src="search.js"></script>
+</body>
+</html>

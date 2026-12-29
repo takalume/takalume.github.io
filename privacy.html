@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takalume プライバシー</title>
+<meta name="description" content="Takalumeの通信、写真の扱い、端末内に保存される記録と削除方法。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Takalume プライバシー">
+<meta property="og:description" content="Intelligent analysis. Natural results. Complete control.">
+<meta property="og:image" content="ogp.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="index.html"><img src="icon.png" alt="Takalume"><span class="name">Takalume</span></a>
+  <nav aria-label="サイト内ナビゲーション">
+    <a href="index.html">トップ</a>
+    <a href="download.html">ダウンロード</a>
+    <a href="changelog.html">更新履歴</a>
+    <a href="help.html">ヘルプ</a>
+    <a href="faq.html">FAQ</a>
+    <a href="gallery.html">ギャラリー</a>
+    <a href="features.html">機能</a>
+    <a href="ai-technology.html">AI技術</a>
+    <a href="roadmap.html">ロードマップ</a>
+    <a href="privacy.html" aria-current="page">プライバシー</a>
+    <a href="contact.html">問い合わせ</a>
+    <a href="search.html">検索</a>
+  </nav>
+</div></header>
+<main>
+<h1 class="page-title">プライバシー</h1>
+<p>Takalumeの現像とAI分析は、すべてお使いのPCの中で行います。
+写真が外部へ送信されることはありません。</p>
+
+<h2>通信について</h2>
+<ul class="tight">
+<li>アプリの通信は、初回起動時のAIモデルダウンロードのみです。
+大きい認識モデル2つ（ConvNeXt-LargeとCLIP ViT-L/14、合計約500MB）を、
+公開配布元（Hugging Face）からHTTPSで取得します。</li>
+<li>取得したモデルはサイズとSHA-256で検証してから使います。
+ダウンロードに失敗してもアプリは起動し、次回起動時に再試行します。
+モデルが揃った後はオフラインで動作します。</li>
+<li>写真、現像パラメーター、評価・キーワードなどが
+ダウンロード先やその他のサーバーへ送られることはありません。</li>
+<li>ヘルプページをブラウザで開く機能は、端末内に書き出した
+HTMLファイルを開くだけで、アップロードはしません。</li>
+</ul>
+<p class="note">このページの内容は、現行アプリのコード
+（通信処理と保存先）を確認して書いています。
+将来の版で通信の仕様が変わる場合は、このページも更新します。</p>
+
+<h2>端末内に保存されるもの</h2>
+<p>次のデータは <code>%LOCALAPPDATA%\AIRawDeveloper</code> 配下に保存されます。
+（フォルダー名は旧名のまま維持しています。）</p>
+<div class="table-wrap"><table>
+<tr><th>もの</th><th>場所・内容</th></tr>
+<tr><td>AIモデル</td><td><code>models</code> フォルダー。初回ダウンロードした大モデルと検証済みマーカー。</td></tr>
+<tr><td>カタログ</td><td><code>catalog.sqlite3</code>。写真のパス、評価、キーワード、コレクション、編集パラメーター、編集履歴など。写真そのものはコピーしません。</td></tr>
+<tr><td>カタログのバックアップ</td><td><code>catalog_backups</code> フォルダーなど。</td></tr>
+<tr><td>エラーログ</td><td><code>ai_error.log</code>。AI処理に失敗したときの理由と詳細。外部へは送られません。</td></tr>
+<tr><td>ヘルプHTML</td><td><code>takalume_help.html</code>。ブラウザ表示用に書き出したもの。</td></tr>
+</table></div>
+<p>アプリの設定（表示状態、書き出し設定など）と、任意で有効にした場合の
+記録系データ（提案チップの受諾／拒否、AI判定の境界距離の記録
+<code>ai_margin_log</code> など）は、Qtの設定保存（QSettings）を通じて
+端末内に保存されます。これらの記録は既定では無効のものが中心で、
+判定や現像結果へ自動で反映されることはありません。</p>
+
+<h2>テレメトリー・クラッシュレポート</h2>
+<p>利用状況の送信（テレメトリー）や、クラッシュレポートの自動送信は
+行っていません。エラーが起きた場合も、記録は端末内のログに残るだけです。</p>
+
+<h2>書き出した写真のメタデータ</h2>
+<p>GPS・機材シリアル番号・MakerNoteは、既定で書き出し時に除去されます。
+必要な場合は書き出し設定で変更できます。撮影情報（機種・レンズ・露出など）や
+作者・著作権情報は引き継がれる場合があります。</p>
+
+<h2>データを消す方法</h2>
+<ol>
+<li>Takalumeを終了します。</li>
+<li>記録系データだけ消したい場合は、アプリ内の各記録の
+「消す」ボタン（設定まわり）を使ってください。</li>
+<li>モデル・カタログ・ログをまとめて消す場合は、
+エクスプローラーで <code>%LOCALAPPDATA%\AIRawDeveloper</code> フォルダーを
+削除します。次回起動時にモデルは再ダウンロードされ、
+カタログは新規作成されます。評価・キーワード・編集内容も消えるため、
+必要な場合は先にバックアップしてください。</li>
+</ol>
+<p>元のRAWファイルはTakalumeによって変更・削除されません。
+書き出した画像と、その横に保存されるパラメーター記録
+（<code>.params.json</code>）は、通常のファイルとしてご自身で削除できます。</p>
+
+</main>
+<footer>
+Takalume / Developed by TAKA<br>
+Intelligent analysis. Natural results. Complete control.
+</footer>
+
+</body>
+</html>

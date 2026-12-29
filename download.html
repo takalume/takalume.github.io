@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takalume ダウンロード</title>
+<meta name="description" content="Takalume最新版のダウンロードと導入手順。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Takalume ダウンロード">
+<meta property="og:description" content="Intelligent analysis. Natural results. Complete control.">
+<meta property="og:image" content="ogp.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="index.html"><img src="icon.png" alt="Takalume"><span class="name">Takalume</span></a>
+  <nav aria-label="サイト内ナビゲーション">
+    <a href="index.html">トップ</a>
+    <a href="download.html" aria-current="page">ダウンロード</a>
+    <a href="changelog.html">更新履歴</a>
+    <a href="help.html">ヘルプ</a>
+    <a href="faq.html">FAQ</a>
+    <a href="gallery.html">ギャラリー</a>
+    <a href="features.html">機能</a>
+    <a href="ai-technology.html">AI技術</a>
+    <a href="roadmap.html">ロードマップ</a>
+    <a href="privacy.html">プライバシー</a>
+    <a href="contact.html">問い合わせ</a>
+    <a href="search.html">検索</a>
+  </nav>
+</div></header>
+<main>
+
+<h1 class="page-title">ダウンロード</h1>
+<p>Windows向けAI RAW現像ソフト Takalume の最新版です。</p>
+<div class="cta left">
+  <a class="btn" href="https://github.com/takalume/takalume.github.io/releases/latest/download/Takalume.exe">Takalume.exe をダウンロード</a>
+  <a class="btn sub" href="changelog.html">更新履歴を見る</a>
+</div>
+<table>
+<tr><th>項目</th><th>内容</th></tr>
+<tr><td>最新バージョン</td><td>v1.0.0（2026年12月29日・初回公開版）</td></tr>
+<tr><td>対応OS</td><td>Windows 11（64bit）で実機確認済み。その他のWindowsバージョンは未検証です</td></tr>
+<tr><td>形式</td><td>単体EXE（Takalume.exe、約193MB／202,759,680バイト）。インストール不要で、ダウンロードしたEXEをそのまま起動します</td></tr>
+<tr><td>SHA-256</td><td><code class="hash">86a6f9c45f4028f29388bcdac735237f834a0882a0c1ff5e25c84fde1929b16b</code></td></tr>
+<tr><td>初回起動</td><td>大きいAIモデル2つ（合計約500MB）を自動ダウンロードします。ネット接続が必要です。失敗してもアプリは起動し、次回起動時に再試行します</td></tr>
+<tr><td>署名</td><td>EXEは未署名のため、起動時にWindows SmartScreenの警告が表示されることがあります</td></tr>
+</table>
+<h2>導入手順</h2>
+<ol>
+<li>上のボタンから <code>Takalume.exe</code> をダウンロードします。</li>
+<li>ダウンロードしたEXEをダブルクリックして起動します。インストール作業はありません。</li>
+<li>初回起動時にAIモデル（約500MB）のダウンロードが始まります。終わるまで閉じないでください。</li>
+<li>写真を開いて「AI自動現像」を押すと、現像案が6つ表示されます。</li>
+</ol>
+<p class="note">配布ファイル名は <code>Takalume.exe</code> に統一しています。
+ダウンロードボタンはGitHub Releasesの最新版アセットへリンクしています。
+古いバージョンはGitHub Releasesの一覧から入手できます。</p>
+<h2>既知の問題</h2>
+<ul>
+<li>EXEが未署名のため、SmartScreen警告が出ることがあります。</li>
+<li>自動更新はありません。アプリの「ヘルプ→更新を確認」で新しい版があるか手動確認できます（押したときだけ通信します）。</li>
+<li>初回のモデルダウンロードにはネット接続が必要です（ダウンロードなしでも手動現像はできます。詳しくは<a href="faq.html">FAQ</a>）。</li>
+<li>GPU（DirectML）による高速化の実効性は環境により異なり、未検証の環境があります。</li>
+<li>AI自動判定には偏りが残っており、提案チップで補う方式です。判定が外れたら手動調整で直せます。</li>
+</ul>
+
+</main>
+<footer>
+Takalume / Developed by TAKA<br>
+Intelligent analysis. Natural results. Complete control.
+</footer>
+</body>
+</html>
