@@ -10,13 +10,13 @@
 <meta property="og:description" content="Intelligent analysis. Natural results. Complete control.">
 <meta property="og:image" content="ogp.png">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="favicon.ico?v=20261229-7">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=20261229-7">
-<link rel="stylesheet" href="style.css?v=20261229-7">
+<link rel="icon" href="favicon.ico?v=20261229-8">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=20261229-8">
+<link rel="stylesheet" href="style.css?v=20261229-8">
 </head>
 <body>
 <header class="site"><div class="inner">
-  <a class="brand" href="index.html"><img src="icon.png?v=20261229-7" alt="Takalume"><span class="name">Takalume</span></a>
+  <a class="brand" href="index.html"><img src="icon.png?v=20261229-8" alt="Takalume"><span class="name">Takalume</span></a>
   <nav aria-label="サイト内ナビゲーション">
     <a href="index.html">トップ</a>
     <a href="features.html">機能</a>
@@ -30,17 +30,21 @@
 <h1 class="page-title">要望を送る</h1>
 <p>選んで、書くだけ。1分で送れます。</p>
 
-<form id="fb-form" novalidate>
+<form id="fb-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+<input type="hidden" name="access_key" value="f636c8d7-4bd0-485c-89c4-144796badf63">
+<input type="hidden" name="subject" id="fb-subject" value="[Takalume要望] 改善してほしい">
+<input type="hidden" name="from_name" value="Takalume公式サイト 要望フォーム">
+<input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
 <fieldset class="fb-group">
 <legend><span class="fb-step">1</span>どんな内容ですか</legend>
 <div class="fb-cards">
-<label class="fb-card"><input type="radio" name="fb-category" value="改善してほしい" checked>
+<label class="fb-card"><input type="radio" name="種類" value="改善してほしい" checked>
 <span class="fb-card-body"><b>改善してほしい</b><small>今ある機能をもっと良く</small></span></label>
-<label class="fb-card"><input type="radio" name="fb-category" value="追加してほしい機能">
+<label class="fb-card"><input type="radio" name="種類" value="追加してほしい機能">
 <span class="fb-card-body"><b>追加してほしい機能</b><small>新しくできるように</small></span></label>
-<label class="fb-card"><input type="radio" name="fb-category" value="不具合">
+<label class="fb-card"><input type="radio" name="種類" value="不具合">
 <span class="fb-card-body"><b>不具合</b><small>動かない・おかしい</small></span></label>
-<label class="fb-card"><input type="radio" name="fb-category" value="その他">
+<label class="fb-card"><input type="radio" name="種類" value="その他">
 <span class="fb-card-body"><b>その他</b><small>感想・質問など</small></span></label>
 </div>
 </fieldset>
@@ -48,15 +52,15 @@
 <fieldset class="fb-group">
 <legend><span class="fb-step">2</span>どれについてですか</legend>
 <div class="fb-chips">
-<label class="fb-chip"><input type="radio" name="fb-target" value="PC版" checked><span>PC版</span></label>
-<label class="fb-chip"><input type="radio" name="fb-target" value="Android版"><span>Android版</span></label>
-<label class="fb-chip"><input type="radio" name="fb-target" value="Webサイト"><span>Webサイト</span></label>
+<label class="fb-chip"><input type="radio" name="対象" value="PC版" checked><span>PC版</span></label>
+<label class="fb-chip"><input type="radio" name="対象" value="Android版"><span>Android版</span></label>
+<label class="fb-chip"><input type="radio" name="対象" value="Webサイト"><span>Webサイト</span></label>
 </div>
 </fieldset>
 
 <div class="fb-group">
 <label class="fb-legend" for="fb-body"><span class="fb-step">3</span>内容</label>
-<textarea id="fb-body" rows="5" maxlength="4000"
+<textarea id="fb-body" name="内容" rows="5" maxlength="4000"
 placeholder="例）書き出しがもう少し速いとうれしいです。"></textarea>
 <p class="fb-hint">短くて大丈夫です。1行目がタイトルになります。</p>
 </div>
@@ -64,15 +68,16 @@ placeholder="例）書き出しがもう少し速いとうれしいです。"></
 <fieldset class="fb-group">
 <legend><span class="fb-step">4</span>重要度<span class="fb-optional">（任意）</span></legend>
 <div class="fb-chips">
-<label class="fb-chip"><input type="radio" name="fb-importance" value="" checked><span>指定なし</span></label>
-<label class="fb-chip"><input type="radio" name="fb-importance" value="あればうれしい"><span>あればうれしい</span></label>
-<label class="fb-chip"><input type="radio" name="fb-importance" value="ぜひほしい"><span>ぜひほしい</span></label>
-<label class="fb-chip"><input type="radio" name="fb-importance" value="困っている"><span>困っている</span></label>
+<label class="fb-chip"><input type="radio" name="重要度" value="" checked><span>指定なし</span></label>
+<label class="fb-chip"><input type="radio" name="重要度" value="あればうれしい"><span>あればうれしい</span></label>
+<label class="fb-chip"><input type="radio" name="重要度" value="ぜひほしい"><span>ぜひほしい</span></label>
+<label class="fb-chip"><input type="radio" name="重要度" value="困っている"><span>困っている</span></label>
 </div>
 </fieldset>
 
 <div class="cta left fb-actions">
-<button type="button" class="btn" id="fb-send">GitHubで送信する</button>
+<button type="submit" class="btn" id="fb-submit">アカウント不要で送信する</button>
+<button type="button" class="btn sub" id="fb-send">GitHubで送信する</button>
 <button type="button" class="btn sub" id="fb-copy">コピーして送る</button>
 </div>
 <p class="fb-status" id="fb-status" role="status" aria-live="polite"></p>
@@ -87,10 +92,9 @@ placeholder="例）書き出しがもう少し速いとうれしいです。"></
 
 <p class="note"><b>個人情報（氏名・住所・メールアドレスなど）は書かないでください。</b>
 写真を貼る場合は、GPS位置情報や顔が写っていないか確認してください。<br>
-送信にはGitHubアカウント（無料）が必要です。ボタンを押すと、入力済みの
-GitHub Issues作成画面が開くので、内容を確認して投稿してください。
-Issuesがまだ有効化されていない場合は開けないことがあります。そのときは
-「コピーして送る」で文面を保存し、時間をおいてお試しください。</p>
+「アカウント不要で送信する」を押すと、そのまま送信できます（アカウント登録は不要です）。
+送信内容は開発者へメールで届きます。返信が必要な内容には対応できない場合があります。
+GitHubアカウントがある方は「GitHubで送信する」からIssuesとして投稿することもできます。</p>
 <p>詳しい報告テンプレートは<a href="contact.html">問い合わせ</a>、
 よくある質問は<a href="faq.html">FAQ</a>にあります。</p>
 
@@ -121,9 +125,9 @@ Intelligent analysis. Natural results. Complete control.
     return el ? el.value : "";
   }
   function build(){
-    var category = checked("fb-category");
-    var target = checked("fb-target");
-    var importance = checked("fb-importance");
+    var category = checked("種類");
+    var target = checked("対象");
+    var importance = checked("重要度");
     var text = bodyEl.value.trim();
     var firstLine = "";
     var lines = text.split(/\r?\n/);
@@ -143,8 +147,9 @@ Intelligent analysis. Natural results. Complete control.
   function refresh(){
     var data = build();
     previewEl.textContent = data.title + "\n\n" + data.body;
+    document.getElementById("fb-subject").value = "[Takalume要望] " + data.title;
     fallbackLink.href = data.url;
-    var category = checked("fb-category");
+    var category = checked("種類");
     if (PLACEHOLDERS[category]) bodyEl.placeholder = PLACEHOLDERS[category];
   }
   function requireText(){
@@ -205,6 +210,36 @@ Intelligent analysis. Natural results. Complete control.
     } else {
       failed();
     }
+  });
+  document.getElementById("fb-form").addEventListener("submit", function(ev){
+    ev.preventDefault();
+    if (!requireText()) return;
+    refresh();
+    var form = ev.target;
+    var btn = document.getElementById("fb-submit");
+    btn.disabled = true;
+    btn.textContent = "送信中…";
+    statusEl.textContent = "送信しています…";
+    fetch(form.action, {
+      method: "POST",
+      body: new FormData(form),
+      headers: { "Accept": "application/json" }
+    }).then(function(res){
+      return res.json().catch(function(){ return {}; }).then(function(json){
+        if (res.ok && json.success){
+          statusEl.textContent = "送信しました。ありがとうございます！";
+          bodyEl.value = "";
+          refresh();
+        } else {
+          statusEl.textContent = "送信できませんでした。時間をおいて試すか、「GitHubで送信する」か「コピーして送る」を使ってください。";
+        }
+      });
+    }).catch(function(){
+      statusEl.textContent = "送信できませんでした。通信環境を確認するか、「GitHubで送信する」か「コピーして送る」を使ってください。";
+    }).finally(function(){
+      btn.disabled = false;
+      btn.textContent = "アカウント不要で送信する";
+    });
   });
   refresh();
 })();
