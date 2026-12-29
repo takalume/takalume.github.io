@@ -10,13 +10,13 @@
 <meta property="og:description" content="Intelligent analysis. Natural results. Complete control.">
 <meta property="og:image" content="ogp.png">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="favicon.ico?v=20261229-3">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=20261229-3">
-<link rel="stylesheet" href="style.css?v=20261229-3">
+<link rel="icon" href="favicon.ico?v=20261229-4">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=20261229-4">
+<link rel="stylesheet" href="style.css?v=20261229-4">
 </head>
 <body>
 <header class="site"><div class="inner">
-  <a class="brand" href="index.html"><img src="icon.png?v=20261229-3" alt="Takalume"><span class="name">Takalume</span></a>
+  <a class="brand" href="index.html"><img src="icon.png?v=20261229-4" alt="Takalume"><span class="name">Takalume</span></a>
   <nav aria-label="サイト内ナビゲーション">
     <a href="index.html">トップ</a>
     <a href="features.html">機能</a>
@@ -61,22 +61,22 @@
 <li>GPU（DirectML）による高速化の実効性は環境により異なり、未検証の環境があります。</li>
 <li>AI自動判定には偏りが残っており、提案チップで補う方式です。判定が外れたら手動調整で直せます。</li>
 </ul>
-<h2>Android版（開発中）</h2>
-<p>Android版は現在開発中で、公開配布はまだ決まっていません。
-そのため、このページにAndroid版のダウンロードリンクはありません。
-AI判定・マスク生成・RAW現像を端末内で行う作りのため、
-快適に使うにはある程度の性能がある端末をおすすめします。</p>
+<h2>PC版の推奨スペック</h2>
+<p>Takalumeは、AI分析とフル解像度RAW現像をPCの中で行います。
+以下は快適に使うための目安です。実機で確認できている環境は
+Windows 11・RAM 16GB・GeForce RTX 5060搭載PCで、それ以外は実測値ではなく目安として読んでください。</p>
 <table>
-<tr><th>項目</th><th>内容</th></tr>
-<tr><td>状態</td><td>開発中（公開配布は未定）</td></tr>
-<tr><td>対応</td><td>Android 8.0以上、64bit ARM（arm64-v8a）端末</td></tr>
-<tr><td>推奨メモリ</td><td>RAM 6GB以上（最低4GBが目安）</td></tr>
-<tr><td>推奨空き容量</td><td>500MB以上（アプリ＋AIモデル＋書き出し作業分）</td></tr>
-<tr><td>推奨SoC</td><td>Snapdragon 778G／Dimensity 900クラス以上が目安（AI判定・マスク生成・RAW現像の速度のため）</td></tr>
+<tr><th>項目</th><th>推奨スペック（目安）</th></tr>
+<tr><td>OS</td><td>Windows 11（64bit）。その他のWindowsバージョンは未検証です</td></tr>
+<tr><td>CPU</td><td>4コア以上の64bit CPU。コア数が多いほどAI分析・フル解像度現像・書き出しが速くなります</td></tr>
+<tr><td>メモリ</td><td>16GB以上を推奨。8GBでも動く想定ですが、高画素RAW・複数枚処理・マスク多用時は遅くなったり、他のアプリを閉じる必要が出たりする場合があります。4000万画素級以上のRAWや大量の一括書き出しでは32GBあると安心です</td></tr>
+<tr><td>GPU</td><td>DirectML対応GPUを推奨（補助AIモデルの高速化用）。GPUがなくてもCPUで動作します。現像処理の中心はCPUのため、GPUだけで書き出しが劇的に速くなるわけではありません</td></tr>
+<tr><td>空き容量</td><td>2GB以上を推奨。内訳の目安はEXE約193MB、初回ダウンロードする大モデル約500MB、展開されるアプリ本体・カタログ・キャッシュ・書き出し作業分です</td></tr>
+<tr><td>ネット接続</td><td>初回起動時のAIモデルダウンロード（約500MB）に必要です。ダウンロード後は、更新確認を押した場合などを除き、現像自体はオフラインでできます</td></tr>
+<tr><td>画面</td><td>1280×720以上を目安に推奨。写真と左右パネルを広く使うため、大きい画面ほど作業しやすくなります</td></tr>
 </table>
-<p class="note">推奨より低い性能の端末でも動く想定ですが、AI判定やRAW現像に時間がかかる場合があります。
-Android版は実機での検証がまだ済んでいないため、対応・推奨スペックは今後変わる可能性があります。</p>
-
+<p class="note">推奨より低い性能のPCでも動く想定ですが、AI分析やフル解像度書き出しに時間がかかる場合があります。
+速度のために画質を落とす設定にはしていないため、画素数が大きい写真ほどCPUとメモリの余裕が効きます。</p>
 </main>
 <footer>
 <div class="foot-links"><a href="index.html">トップ</a><a href="download.html">ダウンロード</a><a href="changelog.html">更新履歴</a><a href="help.html">ヘルプ</a><a href="faq.html">FAQ</a><a href="gallery.html">ギャラリー</a><a href="features.html">機能</a><a href="ai-technology.html">AI技術</a><a href="roadmap.html">ロードマップ</a><a href="privacy.html">プライバシー</a><a href="licenses.html">ライセンス</a><a href="contact.html">問い合わせ</a><a href="search.html">検索</a></div>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Takalume 管理</title>
+<link rel="icon" href="favicon.ico?v=20261229-4">
+<link rel="stylesheet" href="style.css?v=20261229-4">
+<style>
+.admin-wrap{max-width:760px;margin:0 auto}
+.login-box,.admin-box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px;margin:24px 0}
+.login-box label{display:block;margin:14px 0 6px;color:var(--sub);font-size:14px}
+.login-box input{width:100%;padding:11px 12px;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:6px;font-size:16px;font-family:inherit}
+.login-box button,.admin-box button{margin-top:18px;background:var(--btn);color:#fff;border:none;padding:11px 24px;border-radius:6px;font-size:15px;cursor:pointer;font-family:inherit}
+.login-box button:hover,.admin-box button:hover{filter:brightness(1.12)}
+.error{color:#e0a3a3;min-height:1.6em;margin:10px 0 0}
+.admin-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:16px 0}
+.admin-links a{display:block;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:14px 16px;color:var(--text);text-decoration:none}
+.admin-links a:hover{border-color:var(--accent)}
+.admin-links span{display:block;color:var(--sub);font-size:13px;margin-top:3px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="index.html"><img src="icon.png?v=20261229-4" alt="Takalume"><span class="name">Takalume</span></a>
+  <nav aria-label="サイト内ナビゲーション">
+    <a href="index.html">トップ</a>
+    <a href="features.html">機能</a>
+    <a href="gallery.html">ギャラリー</a>
+    <a href="help.html">ヘルプ</a>
+    <a href="download.html">ダウンロード</a>
+    <a href="search.html">検索</a>
+  </nav>
+</div></header>
+<main>
+<div class="admin-wrap">
+<h1 class="page-title">管理</h1>
+
+<section id="login" class="login-box" aria-labelledby="login-title">
+  <h2 id="login-title" style="border:none;padding:0;margin-top:0">ログイン</h2>
+  <form id="login-form">
+    <label for="admin-name">名前</label>
+    <input id="admin-name" name="name" autocomplete="username" required>
+    <label for="admin-password">パスワード</label>
+    <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+    <button type="submit">入る</button>
+    <p id="login-error" class="error" role="alert"></p>
+  </form>
+  <p class="note">このページは静的サイト上の簡易ログインです。秘密情報は置いていません。
+  本当のアクセス制限が必要な情報は、GitHub側のログインで守ってください。</p>
+</section>
+
+<section id="admin" class="admin-box" hidden aria-labelledby="admin-title">
+  <h2 id="admin-title" style="border:none;padding:0;margin-top:0">管理画面</h2>
+  <p>最新版: <strong>v1.0.0</strong>（2026年12月29日・初回公開版）<br>
+  配布ファイル: Takalume.exe（202,759,680バイト）<br>
+  SHA-256: <code class="hash">86a6f9c45f4028f29388bcdac735237f834a0882a0c1ff5e25c84fde1929b16b</code></p>
+
+  <h3>サイト各ページ</h3>
+  <div class="admin-links">
+    <a href="index.html">トップ<span>ヒーロー・作例・対応表</span></a>
+    <a href="download.html">ダウンロード<span>最新版・推奨スペック</span></a>
+    <a href="changelog.html">更新履歴<span>版ごとの変更点</span></a>
+    <a href="help.html">ヘルプ<span>使い方</span></a>
+    <a href="faq.html">FAQ<span>よくある質問</span></a>
+    <a href="gallery.html">ギャラリー<span>作例</span></a>
+    <a href="features.html">機能<span>機能紹介</span></a>
+    <a href="ai-technology.html">AI技術<span>モデルと仕組み</span></a>
+    <a href="roadmap.html">ロードマップ<span>今後の予定</span></a>
+    <a href="privacy.html">プライバシー<span>通信と保存先</span></a>
+    <a href="licenses.html">ライセンス<span>使用ライブラリ等</span></a>
+    <a href="contact.html">問い合わせ<span>連絡方法</span></a>
+    <a href="search.html">検索<span>サイト内検索</span></a>
+  </div>
+
+  <h3>GitHub</h3>
+  <div class="admin-links">
+    <a href="https://github.com/takalume/takalume.github.io">リポジトリ<span>takalume/takalume.github.io</span></a>
+    <a href="https://github.com/takalume/takalume.github.io/releases">Releases<span>EXE配布</span></a>
+    <a href="https://github.com/takalume/takalume.github.io/releases/latest">最新Release<span>現在の配布版</span></a>
+    <a href="https://github.com/takalume/takalume.github.io/issues">Issues<span>問い合わせ・不具合報告</span></a>
+    <a href="data/latest.json">latest.json<span>更新確認用データ</span></a>
+  </div>
+
+  <h3>更新手順メモ</h3>
+  <ol>
+    <li>アプリの版数を上げ、EXEを再ビルドして検証する。</li>
+    <li>download.html・changelog.html・data/latest.json・この管理ページの最新版情報を新しいEXEに合わせる。</li>
+    <li>画像やCSSを差し替えたら、参照URLの <code>?v=</code> の版を上げる。</li>
+    <li>検索インデックスを再生成する（管理ページは検索対象外）。</li>
+    <li>自動アップロードでサイトとReleaseを公開し、公開ページとダウンロードリンクを確認する。</li>
+  </ol>
+  <p class="note">トークンやパスワードなどの秘密情報は、このページにもサイトのファイルにも書かないでください。</p>
+  <button id="logout" type="button">ログアウト</button>
+</section>
+</div>
+</main>
+<footer>
+Takalume / Developed by TAKA<br>
+Intelligent analysis. Natural results. Complete control.
+</footer>
+<script>
+(function(){
+  "use strict";
+  var EXPECTED_HASH = "1f94363163f12c839d81663fe60d1ce9ee7e70ef96b10b1a8dacf925b9d1807c";
+  var login = document.getElementById("login");
+  var admin = document.getElementById("admin");
+  var form = document.getElementById("login-form");
+  var error = document.getElementById("login-error");
+
+  function showAdmin(){
+    login.hidden = true;
+    admin.hidden = false;
+  }
+  function showLogin(){
+    admin.hidden = true;
+    login.hidden = false;
+  }
+  if (sessionStorage.getItem("takalume-admin") === "1") showAdmin();
+
+  async function sha256Hex(text){
+    var bytes = new TextEncoder().encode(text);
+    var digest = await crypto.subtle.digest("SHA-256", bytes);
+    return Array.from(new Uint8Array(digest), function(b){
+      return b.toString(16).padStart(2, "0");
+    }).join("");
+  }
+
+  form.addEventListener("submit", async function(event){
+    event.preventDefault();
+    error.textContent = "";
+    var name = document.getElementById("admin-name").value.trim();
+    var password = document.getElementById("admin-password").value;
+    try {
+      var hash = await sha256Hex(name + ":" + password);
+      if (hash === EXPECTED_HASH) {
+        sessionStorage.setItem("takalume-admin", "1");
+        document.getElementById("admin-password").value = "";
+        showAdmin();
+      } else {
+        error.textContent = "名前かパスワードが違います。";
+      }
+    } catch (e) {
+      error.textContent = "この環境ではログイン照合ができません。HTTPSの公開ページで開いてください。";
+    }
+  });
+
+  document.getElementById("logout").addEventListener("click", function(){
+    sessionStorage.removeItem("takalume-admin");
+    showLogin();
+  });
+})();
+</script>
+</body>
+</html>
