@@ -192,3 +192,44 @@ details.faq{padding:0}
   .section-head h2,.section>h2{font-size:25px}
   .spec th{width:120px}
 }
+
+/* 要望ページ（feedback.html） */
+.fb-group{border:none;margin:26px 0;padding:0}
+.fb-group legend,.fb-legend{display:block;font-size:16px;font-weight:600;
+  margin:0 0 10px;padding:0;color:var(--text)}
+.fb-step{display:inline-block;width:24px;height:24px;border-radius:50%;
+  background:var(--btn);color:#fff;text-align:center;line-height:24px;
+  font-size:14px;font-weight:600;margin-right:8px;vertical-align:1px}
+.fb-optional{color:var(--sub);font-size:13px;font-weight:400}
+.fb-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.fb-card input,.fb-chip input{position:absolute;opacity:0;width:1px;height:1px}
+.fb-card{position:relative;cursor:pointer}
+.fb-card-body{display:block;background:var(--panel);border:1px solid var(--line);
+  border-radius:8px;padding:14px 16px;height:100%}
+.fb-card-body b{display:block;font-size:15px}
+.fb-card-body small{display:block;color:var(--sub);font-size:13px;margin-top:2px}
+.fb-card:hover .fb-card-body,.fb-chip:hover span{border-color:#4d4d4d}
+.fb-card input:checked + .fb-card-body{border-color:var(--accent);
+  background:var(--panel2);box-shadow:inset 0 0 0 1px var(--accent)}
+.fb-chips{display:flex;flex-wrap:wrap;gap:10px}
+.fb-chip{position:relative;cursor:pointer}
+.fb-chip span{display:inline-block;background:var(--panel);
+  border:1px solid var(--line);border-radius:999px;padding:8px 20px;font-size:14px}
+.fb-chip input:checked + span{background:var(--btn);border-color:var(--btn);color:#fff}
+.fb-card input:focus-visible + .fb-card-body,
+.fb-chip input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+#fb-body{width:100%;padding:12px 14px;background:var(--panel);color:var(--text);
+  border:1px solid var(--line);border-radius:8px;font-size:15px;
+  font-family:inherit;line-height:1.7;resize:vertical}
+#fb-body:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+#fb-body.invalid{border-color:#b07a7a}
+.fb-hint{color:var(--sub);font-size:13px;margin:6px 0 0}
+.fb-actions{margin-top:30px}
+button.btn{border:none;cursor:pointer;font-family:inherit}
+button.btn.sub{border:1px solid var(--line)}
+.fb-status{min-height:1.75em;margin:10px 0 0;color:var(--text)}
+@media (max-width:640px){
+  .fb-cards{grid-template-columns:1fr 1fr;gap:10px}
+  .fb-card-body{padding:12px}
+  .fb-actions .btn{flex:1;text-align:center;padding:13px 10px}
+}

@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "published": "2026-12-29",
   "download_url": "https://takalume.github.io/download.html",
   "notes_url": "https://takalume.github.io/changelog.html",
-  "sha256": "86a6f9c45f4028f29388bcdac735237f834a0882a0c1ff5e25c84fde1929b16b",
-  "size_bytes": 202759680
+  "sha256": "5fba1911be9bc4e9173e7c4069d053e69348d4a328ced1ffdcb542f1f1a52063",
+  "size_bytes": 202759168
 }

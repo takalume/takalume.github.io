@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takalume 要望を送る</title>
+<meta name="description" content="Takalumeへの改善・追加機能の要望、不具合報告を、選んで書くだけで簡単に送れるページです。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Takalume 要望を送る">
+<meta property="og:description" content="Intelligent analysis. Natural results. Complete control.">
+<meta property="og:image" content="ogp.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.ico?v=20261229-6">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=20261229-6">
+<link rel="stylesheet" href="style.css?v=20261229-6">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="index.html"><img src="icon.png?v=20261229-6" alt="Takalume"><span class="name">Takalume</span></a>
+  <nav aria-label="サイト内ナビゲーション">
+    <a href="index.html">トップ</a>
+    <a href="features.html">機能</a>
+    <a href="gallery.html">ギャラリー</a>
+    <a href="help.html">ヘルプ</a>
+    <a href="download.html">ダウンロード</a>
+    <a href="search.html">検索</a>
+  </nav>
+</div></header>
+<main>
+<h1 class="page-title">要望を送る</h1>
+<p>選んで、書くだけ。1分で送れます。</p>
+
+<form id="fb-form" novalidate>
+<fieldset class="fb-group">
+<legend><span class="fb-step">1</span>どんな内容ですか</legend>
+<div class="fb-cards">
+<label class="fb-card"><input type="radio" name="fb-category" value="改善してほしい" checked>
+<span class="fb-card-body"><b>改善してほしい</b><small>今ある機能をもっと良く</small></span></label>
+<label class="fb-card"><input type="radio" name="fb-category" value="追加してほしい機能">
+<span class="fb-card-body"><b>追加してほしい機能</b><small>新しくできるように</small></span></label>
+<label class="fb-card"><input type="radio" name="fb-category" value="不具合">
+<span class="fb-card-body"><b>不具合</b><small>動かない・おかしい</small></span></label>
+<label class="fb-card"><input type="radio" name="fb-category" value="その他">
+<span class="fb-card-body"><b>その他</b><small>感想・質問など</small></span></label>
+</div>
+</fieldset>
+
+<fieldset class="fb-group">
+<legend><span class="fb-step">2</span>どれについてですか</legend>
+<div class="fb-chips">
+<label class="fb-chip"><input type="radio" name="fb-target" value="PC版" checked><span>PC版</span></label>
+<label class="fb-chip"><input type="radio" name="fb-target" value="Android版"><span>Android版</span></label>
+<label class="fb-chip"><input type="radio" name="fb-target" value="Webサイト"><span>Webサイト</span></label>
+</div>
+</fieldset>
+
+<div class="fb-group">
+<label class="fb-legend" for="fb-body"><span class="fb-step">3</span>内容</label>
+<textarea id="fb-body" rows="5" maxlength="4000"
+placeholder="例）書き出しがもう少し速いとうれしいです。"></textarea>
+<p class="fb-hint">短くて大丈夫です。1行目がタイトルになります。</p>
+</div>
+
+<fieldset class="fb-group">
+<legend><span class="fb-step">4</span>重要度<span class="fb-optional">（任意）</span></legend>
+<div class="fb-chips">
+<label class="fb-chip"><input type="radio" name="fb-importance" value="" checked><span>指定なし</span></label>
+<label class="fb-chip"><input type="radio" name="fb-importance" value="あればうれしい"><span>あればうれしい</span></label>
+<label class="fb-chip"><input type="radio" name="fb-importance" value="ぜひほしい"><span>ぜひほしい</span></label>
+<label class="fb-chip"><input type="radio" name="fb-importance" value="困っている"><span>困っている</span></label>
+</div>
+</fieldset>
+
+<div class="cta left fb-actions">
+<button type="button" class="btn" id="fb-send">GitHubで送信する</button>
+<button type="button" class="btn sub" id="fb-copy">コピーして送る</button>
+</div>
+<p class="fb-status" id="fb-status" role="status" aria-live="polite"></p>
+<p class="fb-hint" id="fb-fallback" hidden>新しいタブが開かなかった場合は、
+<a id="fb-fallback-link" href="https://github.com/takalume/takalume.github.io/issues/new" target="_blank" rel="noopener">こちらを押して</a>ください。</p>
+
+<details id="fb-preview-box">
+<summary>送信内容のプレビュー</summary>
+<pre class="template" id="fb-preview"></pre>
+</details>
+</form>
+
+<p class="note"><b>個人情報（氏名・住所・メールアドレスなど）は書かないでください。</b>
+写真を貼る場合は、GPS位置情報や顔が写っていないか確認してください。<br>
+送信にはGitHubアカウント（無料）が必要です。ボタンを押すと、入力済みの
+GitHub Issues作成画面が開くので、内容を確認して投稿してください。
+Issuesがまだ有効化されていない場合は開けないことがあります。そのときは
+「コピーして送る」で文面を保存し、時間をおいてお試しください。</p>
+<p>詳しい報告テンプレートは<a href="contact.html">問い合わせ</a>、
+よくある質問は<a href="faq.html">FAQ</a>にあります。</p>
+
+</main>
+<footer>
+<div class="foot-links"><a href="index.html">トップ</a><a href="download.html">ダウンロード</a><a href="changelog.html">更新履歴</a><a href="help.html">ヘルプ</a><a href="faq.html">FAQ</a><a href="gallery.html">ギャラリー</a><a href="features.html">機能</a><a href="ai-technology.html">AI技術</a><a href="roadmap.html">ロードマップ</a><a href="privacy.html">プライバシー</a><a href="licenses.html">ライセンス</a><a href="contact.html">問い合わせ</a><a href="feedback.html">要望を送る</a><a href="search.html">検索</a></div>
+Takalume / Developed by TAKA<br>
+Intelligent analysis. Natural results. Complete control.
+</footer>
+<script>
+(function(){
+  "use strict";
+  var ISSUES_NEW = "https://github.com/takalume/takalume.github.io/issues/new";
+  var PLACEHOLDERS = {
+    "改善してほしい": "例）書き出しがもう少し速いとうれしいです。",
+    "追加してほしい機能": "例）○○ができる機能がほしいです。理由は…",
+    "不具合": "例）○○を押すと固まります。バージョンと再現手順（1. … 2. …）があると助かります。",
+    "その他": "自由にどうぞ。"
+  };
+  var bodyEl = document.getElementById("fb-body");
+  var statusEl = document.getElementById("fb-status");
+  var previewEl = document.getElementById("fb-preview");
+  var fallbackEl = document.getElementById("fb-fallback");
+  var fallbackLink = document.getElementById("fb-fallback-link");
+
+  function checked(name){
+    var el = document.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : "";
+  }
+  function build(){
+    var category = checked("fb-category");
+    var target = checked("fb-target");
+    var importance = checked("fb-importance");
+    var text = bodyEl.value.trim();
+    var firstLine = "";
+    var lines = text.split(/\r?\n/);
+    for (var i = 0; i < lines.length; i++){
+      if (lines[i].trim()){ firstLine = lines[i].trim().replace(/^#+\s*/, ""); break; }
+    }
+    if (firstLine.length > 50) firstLine = firstLine.slice(0, 50) + "…";
+    var title = "[" + category + "][" + target + "] " + (firstLine || category);
+    var body = "## 種類\n" + category + "\n\n## 対象\n" + target +
+      "\n\n## 内容\n" + (text || "（未入力）");
+    if (importance) body += "\n\n## 重要度\n" + importance;
+    body += "\n\n---\nTakalume公式サイトの「要望を送る」ページから作成";
+    var url = ISSUES_NEW + "?title=" + encodeURIComponent(title) +
+      "&body=" + encodeURIComponent(body);
+    return { title: title, body: body, url: url, text: text };
+  }
+  function refresh(){
+    var data = build();
+    previewEl.textContent = data.title + "\n\n" + data.body;
+    fallbackLink.href = data.url;
+    var category = checked("fb-category");
+    if (PLACEHOLDERS[category]) bodyEl.placeholder = PLACEHOLDERS[category];
+  }
+  function requireText(){
+    if (bodyEl.value.trim()){ bodyEl.classList.remove("invalid"); return true; }
+    bodyEl.classList.add("invalid");
+    statusEl.textContent = "内容を書いてください（1行でも大丈夫です）。";
+    bodyEl.focus();
+    return false;
+  }
+  document.getElementById("fb-form").addEventListener("input", function(){
+    statusEl.textContent = "";
+    refresh();
+  });
+  document.getElementById("fb-send").addEventListener("click", function(){
+    if (!requireText()) return;
+    var data = build();
+    var win = window.open(data.url, "_blank", "noopener");
+    if (win){
+      statusEl.textContent = "GitHubの作成画面を開きました。内容を確認して投稿してください。";
+      fallbackEl.hidden = true;
+    } else {
+      statusEl.textContent = "新しいタブを開けませんでした。下のリンクを押してください。";
+      fallbackEl.hidden = false;
+    }
+  });
+  function copyFallback(text){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  document.getElementById("fb-copy").addEventListener("click", function(){
+    if (!requireText()) return;
+    var data = build();
+    var text = data.title + "\n\n" + data.body;
+    function done(){
+      statusEl.textContent = "コピーしました。GitHub Issuesの新規作成画面などに貼り付けて送ってください。";
+    }
+    function failed(){
+      if (copyFallback(text)){ done(); return; }
+      document.getElementById("fb-preview-box").open = true;
+      var range = document.createRange();
+      range.selectNodeContents(previewEl);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      statusEl.textContent = "自動コピーできませんでした。下のプレビューを選択したので、手動でコピーしてください。";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, failed);
+    } else {
+      failed();
+    }
+  });
+  refresh();
+})();
+</script>
+</body>
+</html>
