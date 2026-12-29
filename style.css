@@ -233,3 +233,10 @@ button.btn.sub{border:1px solid var(--line)}
   .fb-card-body{padding:12px}
   .fb-actions .btn{flex:1;text-align:center;padding:13px 10px}
 }
+
+/* ダウンロードページ: 警告ガイド・安心材料 */
+.warn-guide,.assurance{margin:34px 0}
+.warn-guide h2,.assurance h2{font-size:26px;border:none;padding:0;margin:0 0 10px}
+.warn-guide figure.shot img{max-width:920px}
+.assurance .cards{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.assurance .card code.hash{font-size:12px}
