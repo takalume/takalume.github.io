@@ -263,3 +263,6 @@ button.btn.sub{border:1px solid var(--line)}
 @media (max-width:480px){
   .dev-tiles{grid-template-columns:repeat(2,1fr)}
 }
+.dev-icon{margin:20px 0 0}
+.dev-icon img{width:min(300px,100%);height:auto;display:block;border:1px solid var(--line);border-radius:12px}
+.dev-icon figcaption{color:var(--sub);font-size:13px;margin-top:7px}
