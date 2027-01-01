@@ -10,13 +10,13 @@
 <meta property="og:description" content="Intelligent analysis. Natural results. Complete control.">
 <meta property="og:image" content="ogp.png">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="favicon.ico?v=20270101-1">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=20270101-1">
-<link rel="stylesheet" href="style.css?v=20270101-1">
+<link rel="icon" href="favicon.ico?v=20270101-2">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=20270101-2">
+<link rel="stylesheet" href="style.css?v=20270101-2">
 </head>
 <body>
 <header class="site"><div class="inner">
-  <a class="brand" href="index.html"><img src="icon.png?v=20270101-1" alt="Takalume"><span class="name">Takalume</span></a>
+  <a class="brand" href="index.html"><img src="icon.png?v=20270101-2" alt="Takalume"><span class="name">Takalume</span></a>
   <nav aria-label="サイト内ナビゲーション">
     <a href="index.html">トップ</a>
     <a href="features.html">機能</a>
@@ -32,6 +32,45 @@
 <h1 class="page-title">更新履歴</h1>
 <p>新しい順に、主な変更を記載しています。新機能は基本的に既定オフ／中立で、
 使わない限り従来の現像結果は変わりません。</p>
+
+<h2>v1.2.0（2027年1月1日）</h2>
+<p>2026年12月30日のv1.1.0以降にまとめた変更を、週次公開として
+出した版です。大きな機能追加が多いため、マイナー版を上げました。
+新機能は基本的に既定オフ／中立で、使わない限り既定のAI判定・
+現像結果は従来と変わりません。</p>
+<h3>新機能</h3>
+<ul>
+<li>AIノイズ低減・強（NAFNet-SIDD）とAI手ブレ補正
+（NAFNet-REDS）を追加しました。どちらも手動・既定オフで、
+使うときだけ確認のうえ任意ダウンロードします
+（約108MB／約88MB）。手ブレ補正はピンボケには効かず、
+悪化する場合があります。GPU推奨です。</li>
+<li>提案チップを強化しました。暗部が沈む・有彩ハイライトが
+飛ぶ・紫/緑フリンジ・肌色の彩度盛りなどの提案と、
+WB・夕景・雪・逆光・霧の判定改善、候補案の順位付けで
+色飛びを悪化させる案を上位にしにくくするガードを含みます。
+すべて表示のみで、押したときだけ効きます。</li>
+<li>設定は上部バーの右端から開けるようになり、起動時に
+前回の作業を復元するか確認します。フィルムストリップの
+大きさ切替、スライダー値の直接入力、グループ単位リセット、
+右クリック選別、フルスクリーン表示、お気に入りフォルダ、
+既定アプリで開く、比較相手の固定も追加しました。</li>
+<li>表示中の写真へのメタデータ一括適用、メタデータ
+プリセット、撮影日時シフト、手動レンズプロファイル選択、
+選別取り消し（Ctrl+Alt+Z）、画質診断を追加しました。</li>
+<li>カタログの復元と定期バックアップ（既定オフ）を
+追加しました。復元前には現在のカタログを退避します。</li>
+</ul>
+<h3>改善</h3>
+<ul>
+<li>一括現像の中止、手動マスクの「輪郭を精密化」、
+ハイライトロールオフ脱色、好み学習のオフ／件数表示／消去、
+レンズ補正の誤適用防止などを追加・改善しました。</li>
+<li>内部処理を高速化しました（高速化第36〜44弾）。
+測定は開発環境でのもので、実機での効果は未確認です。</li>
+<li>Windows実機での新機能の見え方・操作感、DirectML GPUの
+実効性は未確認です。</li>
+</ul>
 
 <h2>v1.1.0（2026年12月30日）</h2>
 <p>設定画面と起動時更新通知を追加したため、マイナー版を上げました。</p>
